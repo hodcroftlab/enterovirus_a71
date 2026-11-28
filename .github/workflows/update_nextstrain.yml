@@ -108,7 +108,7 @@ jobs:
           git push origin master
         shell: bash -l {0}
 
-      - name: Upload workflow artifacts (optional)
+      - name: Upload workflow artifacts
         if: always()
         uses: actions/upload-artifact@v7
         with: 
