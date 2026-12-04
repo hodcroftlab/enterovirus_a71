@@ -229,14 +229,13 @@ rule update_sequences:
     shell:
         """
         touch {params.temp} && rm {params.temp}
-        cat {params.file_ending} > {params.temp}
+        awk 1 {params.file_ending} > {params.temp}
         python scripts/update_sequences.py --in_seq {params.temp} --out_seq {output.sequences} --dates {params.date_last_updated} \
         --local_accession {params.local_accn} --meta {input.metadata} --add {input.extra_metadata} \
         --ingest_seqs {input.sequences}
         rm {params.temp}
-        awk '/^>/{{if (seen[$1]++ == 0) print; next}} !/^>/{{print}}' {output.sequences} > {params.temp} && mv {params.temp} {output.sequences}
+        awk '/^>/{{keep = !seen[$1]++; if (!keep) dropped++}} keep; END{{print "update_sequences: removed " dropped+0 " duplicate sequences, kept " length(seen) > "/dev/stderr"}}' {output.sequences} > {params.temp} && mv {params.temp} {output.sequences}
         """
-
 
 
 ##############################
@@ -403,6 +402,8 @@ rule filter:
           - {params.sequences_per_group} sequence(s) per {params.group_by!s}
           - from {params.min_date} onwards
           - excluding strains in {input.exclude}
+
+        Reason saved to {output.reason}
         """
     input:
         sequences = rules.deduplicate.output.sequences, ## x had no sequence data -> dropped because they don't meet the min sequence length in blast_sort
@@ -412,7 +413,7 @@ rule filter:
         include = files.incl_strains,
     output:
         sequences = "{seg}/results/filtered.fasta",
-        reason ="{seg}/results/reasons.tsv",
+        reason = "logs/reasons_filter_{seg}.tsv",
         include = "{seg}/results/include.txt"
     log:
         "logs/filter.{seg}.log"
