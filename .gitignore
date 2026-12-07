@@ -47,6 +47,7 @@ compare-alignments
 !/data/local_accn.txt
 !/data/references
 !/ingest/data/references/
+!/data/inferred-root.fasta
 
 ## part of nextstrain-builds-data repo
 data/meta_ENPEN.tsv
