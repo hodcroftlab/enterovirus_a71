@@ -1,0 +1,28 @@
+augur refine is using TreeTime version 0.12.1
+pruning leaf  ancestral_sequence
+pruning leaf  AB575914
+pruning leaf  AB575913
+pruning leaf  AB482183
+pruning leaf  FJ357384
+pruning leaf  FJ357383
+pruning leaf  FJ357382
+pruning leaf  FJ357381
+pruning leaf  FJ357379
+pruning leaf  FJ357380
+pruning leaf  LT719065
+
+55.74	###TreeTime.run: INITIAL ROUND
+
+125.10	###TreeTime.run: ITERATION 1 out of 2 iterations
+
+228.92	###TreeTime.run: ITERATION 2 out of 2 iterations
+
+562.20	###TreeTime.run: FINAL ROUND - confidence estimation via marginal
+      	reconstruction
+
+Inferred a time resolved phylogeny using TreeTime:
+	Sagulenko et al. TreeTime: Maximum-likelihood phylodynamic analysis
+	Virus Evolution, vol 4, https://academic.oup.com/ve/article/4/1/vex042/4794731
+
+updated tree written to whole_genome/results/tree.nwk
+node attributes written to whole_genome/results/branch_lengths.json

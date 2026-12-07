@@ -7,11 +7,10 @@ B1	nuc	597	T
 B1	nuc	726	A
 B1	nuc	810	T
 
-B2	nuc	543	C
-B2	nuc	411	T
-B2	nuc	423	C
-B2	nuc	426	T
-B2	nuc	645	A
+B2	nuc	171	T
+B2	nuc	264	C
+B2	nuc	384	C
+B2	nuc	738	C
 
 B3	nuc	297	C
 B3	nuc	432	C
@@ -26,8 +25,10 @@ B5	nuc	238	C
 B5	nuc	642	C
 B5	nuc	711	C
 
-C	nuc	550	T
-C	nuc	720	C
+C	nuc	240	C
+C	nuc	468	G
+C	nuc	744	G
+C	nuc	639	A
 
 C3	nuc	222	T
 C3	nuc	612	C

@@ -1,12 +1,13 @@
 augur refine is using TreeTime version 0.12.1
+pruning leaf  ancestral_sequence
 
-39.23	###TreeTime.run: INITIAL ROUND
+45.50	###TreeTime.run: INITIAL ROUND
 
-233.44	###TreeTime.run: ITERATION 1 out of 2 iterations
+222.05	###TreeTime.run: ITERATION 1 out of 2 iterations
 
-543.95	###TreeTime.run: ITERATION 2 out of 2 iterations
+489.84	###TreeTime.run: ITERATION 2 out of 2 iterations
 
-1517.91	###TreeTime.run: FINAL ROUND - confidence estimation via marginal
+1664.23	###TreeTime.run: FINAL ROUND - confidence estimation via marginal
        	reconstruction
 
 Inferred a time resolved phylogeny using TreeTime:

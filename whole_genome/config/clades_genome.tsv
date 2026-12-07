@@ -1,10 +1,7 @@
 clade	gene	site	alt
-B2	VP1	292	N
-B2	3D	93	K
-B2	nuc	1655	T
-B2	nuc	6785	T
-B2	nuc	7143	A
+B2	nuc	7151	A
 B2	nuc	7277	G
+B2	nuc	3161	G
 
 B5	nuc	121	T
 B5	nuc	1409	A
@@ -22,14 +19,15 @@ B3	nuc	2768	T
 B3	nuc	3296	G
 B3	nuc	6968	G
 
-B	nuc	1403	G
-B	nuc	3182	C
-B	nuc	5237	C
-B	nuc	5813	C
+B	nuc	1084	A
+B	nuc	1892	C
+B	nuc	2565	G
+B	nuc	3669	T
+B	nuc	5738	G
 
-B1	nuc	1505	A
-B1	nuc	3392	T
-B1	nuc	7283	A
+B1	nuc	938	G
+B1	nuc	3815	A
+B1	nuc	4907	T
 
 C	nuc	1892	G
 C	nuc	2428	G

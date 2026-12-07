@@ -421,7 +421,7 @@ rule filter:
         group_by = "country year", # dropped because of ambiguous year information
         sequences_per_group = 500, # set lower if you want to have a max sequences per group
         strain_id_field = config["id_field"],
-        min_date = 1975,  # BrCr was collected in 1970
+        min_date = 1970,  # BrCr was collected in 1970
         exclude_enpen = "--exclude-where ENPEN=True" if not INCL_ENPEN else "", # INCL_ENPEN was defined on line 32
         ref = REFERENCE if INCLUDE_REF else "" # add reference sequence to the include list if you want to keep it in the tree
     shell:
@@ -626,7 +626,8 @@ rule refine:
         strain_id_field = config["id_field"],
         clock_rate = 0.004, # remove for estimation
         clock_std_dev = 0.0015,
-        rooting = lambda wildcards: "--root mid_point" if wildcards.seg == "P1" else "--root mid_point"
+        rooting = "--root ancestral_sequence"
+        # rooting = lambda wildcards: "--root mid_point" if wildcards.seg == "P1" else "--root mid_point"
         # rooting = F"--root {REFERENCE}",
         # rooting = "--root AB575916 AB575939", ## B and C sequence
         # rooting = lambda wildcards: (

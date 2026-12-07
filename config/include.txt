@@ -42,3 +42,4 @@ KJ686178
 PX260179 # D genotype
 PX260180 # G genotype
 
+ancestral_sequence

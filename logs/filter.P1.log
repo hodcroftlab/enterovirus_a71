@@ -1,8 +1,8 @@
-14151 strains were dropped during filtering
+14147 strains were dropped during filtering
 	1 had no metadata
 	14032 had no sequence data
 	110 were dropped because they were in config/exclude.txt
-	15 were dropped because they were earlier than 1975.0 or missing a date
-	24 were added back because they were in P1/results/include.txt
+	12 were dropped because they were earlier than 1970.0 or missing a date
+	25 were added back because they were in P1/results/include.txt
 	17 were dropped because of subsampling criteria
-2076 strains passed all filters
+2081 strains passed all filters
